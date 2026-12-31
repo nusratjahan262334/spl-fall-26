@@ -32,3 +32,5 @@ See [PROGRESS.md](PROGRESS.md).
 
 Write a few sentences about what you
 want to achieve through this course.
+
+My goal in this Structured Programming Language Laboratory course is to learn C programming well,improve my problem-solving skills and write clean error-free code through regular practice.
